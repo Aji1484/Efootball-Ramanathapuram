@@ -1,0 +1,114 @@
+/* Global Esports Dark Theme */
+.stApp {
+    background: radial-gradient(circle at top right, #111c3d 0%, #0a0e1a 55%, #060911 100%);
+    color: #F1F5F9;
+}
+
+/* Custom Pro Sidebar Styling */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #090d18 0%, #0f172a 100%);
+    border-right: 1px solid rgba(255, 215, 0, 0.18);
+}
+
+[data-testid="stSidebarNav"] {
+    padding-top: 0.5rem;
+}
+
+[data-testid="stSidebarNav"] a {
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin: 3px 8px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stSidebarNav"] a:hover {
+    background: rgba(56, 189, 248, 0.12);
+    border-left: 3px solid #38BDF8;
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+    background: linear-gradient(90deg, rgba(255, 215, 0, 0.2), rgba(56, 189, 248, 0.08));
+    border-left: 4px solid #FFD700;
+    color: #FFD700 !important;
+}
+
+/* Metric Cards */
+[data-testid="stMetric"] {
+    background: rgba(19, 27, 46, 0.9);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* Hero Banner */
+.hero-box {
+    background: linear-gradient(135deg, #13224d 0%, #0d152b 60%, #1d1708 100%);
+    border: 1px solid rgba(255, 215, 0, 0.4);
+    border-radius: 16px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.hero-title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #FFD700, #FFF3B0, #38BDF8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 6px;
+}
+
+.hero-sub {
+    color: #CBD5E1;
+    font-size: 1.05rem;
+}
+
+/* Cards & Trophy Boxes */
+.esports-card {
+    background: rgba(19, 27, 46, 0.88);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.esports-card:hover {
+    border-color: #FFD700;
+}
+
+.trophy-card {
+    background: linear-gradient(145deg, #1f1b0d 0%, #131b2e 100%);
+    border: 1px solid #FFD700;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.12);
+}
+
+/* Role Badges */
+.badge-founder { background: #FFD700; color: #0A0E1A; padding: 3px 10px; border-radius: 999px; font-weight: 700; font-size: 0.78rem; }
+.badge-admin   { background: #38BDF8; color: #0A0E1A; padding: 3px 10px; border-radius: 999px; font-weight: 700; font-size: 0.78rem; }
+.badge-captain { background: #10B981; color: #0A0E1A; padding: 3px 10px; border-radius: 999px; font-weight: 700; font-size: 0.78rem; }
+.badge-player  { background: #334155; color: #F1F5F9; padding: 3px 10px; border-radius: 999px; font-weight: 600; font-size: 0.78rem; }
+
+/* Chat Bubbles */
+.chat-msg {
+    background: #131B2E;
+    border-left: 3px solid #38BDF8;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.chat-friendly {
+    background: #142621;
+    border-left: 3px solid #10B981;
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
